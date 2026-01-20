@@ -9,6 +9,6 @@ QTIIPQOPEN:=cnssdiag athdiag libtcmd libathtestcmd \
 QTIPRPLOPEN:=iw-full -iw \
             kmod-crypto-ccm kmod-crypto-cmac kmod-crypto-ctr kmod-crypto-gcm kmod-crypto-gf128 \
             kmod-crypto-ghash kmod-crypto-seqiv kmod-qrtr kmod-qrtr-mhi kmod-mhi-bus \
-            kmod-ath kmod-ath12k kmod-cfg80211 kmod-mac80211 \
+            kmod-ath kmod-ath12k kmod-cfg80211 kmod-mac80211 ath11k-fwtest \
             wpad-mesh-openssl wpa-cli hostapd-common hostapd-utils udebug ucode-mod-udebug udebug-cli \
             wifi-scripts wireless-freedom netifd-scripts sysstat control-app-open libtcmd libathtestcmd myftm libtlv2 libtlvutil ftm qca-wifi-scripts
