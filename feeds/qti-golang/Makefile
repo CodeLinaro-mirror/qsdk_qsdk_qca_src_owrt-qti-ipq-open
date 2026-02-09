@@ -5,7 +5,7 @@ PKG_VERSION:=1.16.6
 PKG_SOURCE:=go1.16.6.linux-amd64.tar.gz
 PKG_SOURCE_URL:=https://mirrors.edge.kernel.org/caf_mirrored_source/quic/qsdk/
 PKG_MD5SUM:=27e12a2136b45dfee3a3794483cb29ed
-PKG_LICENSE:=Qualcomm-Technologies-Inc.-Proprietary
+PKG_LICENSE:=BSD-3-Clause
 
 PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)/$(PKG_NAME)-$(PKG_VERSION)
 HOST_BUILD_DIR:=$(BUILD_DIR_HOST)/$(PKG_NAME)/$(PKG_NAME)-$(PKG_VERSION)
