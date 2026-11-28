@@ -3,7 +3,7 @@ include $(TOPDIR)/rules.mk
 PKG_NAME:=qti-golang
 PKG_VERSION:=1.16.6
 PKG_SOURCE:=go1.16.6.linux-amd64.tar.gz
-PKG_SOURCE_URL:=https://mirrors.edge.kernel.org/caf_mirrored_source/quic/qsdk/
+PKG_SOURCE_URL:=https://artifacts.codelinaro.org/artifactory/codelinaro-qsdk/
 PKG_MD5SUM:=27e12a2136b45dfee3a3794483cb29ed
 PKG_LICENSE:=BSD-3-Clause
 
